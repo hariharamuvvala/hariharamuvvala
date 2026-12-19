@@ -16,8 +16,8 @@ My current applied research investigates deterministic engineering controls for 
 ---
 
 ### Featured Systems & Research Artifacts
-* **[`hariharamuvvala.github.io`](https://github.io)** — Research portal hosting threat matrices (MITRE ATLAS + OWASP LLM), governance telemetry mappings, literature syntheses, and guardrail benchmarks.
-* **[`golden-hour-agent-orchestrator`](https://github.com)** — Reference architecture for bounded multi-agent orchestration, state management, and deterministic execution routing.
+* **[`hariharamuvvala.github.io`]( https://hariharamuvvala.github.io)** — Research portal hosting threat matrices (MITRE ATLAS + OWASP LLM), governance telemetry mappings, literature syntheses, and guardrail benchmarks.
+* **[`golden-hour-agent-orchestrator`](https://github.com/hariharamuvvala/golden-hour-agent-orchestrator)** — Reference architecture for bounded multi-agent orchestration, state management, and deterministic execution routing.
 
 ---
 
