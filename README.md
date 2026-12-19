@@ -1,6 +1,6 @@
 ### HariHara Prasad Muvvala
 **Sr. Staff Software Architect | Principal Engineer | AI Security & Verifiable Governance Researcher**  
-India · [LinkedIn](https://linkedin.com/in/hariharamuvvala) · [Research Portal](https:// + hariharamuvvala.github.io)
+India · [LinkedIn](https://linkedin.com/in/hariharamuvvala) · [Research Portal](https://hariharamuvvala.github.io)
 
 I architect production-grade distributed systems, multi-agent AI workflows, and zero-trust cloud platforms for regulated industries. Over 20+ years, I have led enterprise EHR/EMR interoperability (FHIR R4 / HL7), hybrid-cloud modernization, and operationalized the **7-Stage AI Development Life Cycle (AIDLC)** for high-stakes clinical and enterprise workloads.
 
