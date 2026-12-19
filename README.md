@@ -1,16 +1,25 @@
-## Hi there 👋
+### HariHara Prasad Muvvala
+**Sr. Staff Software Architect | Principal Engineer | AI Security & Verifiable Governance Researcher**  
+India · [LinkedIn](https://linkedin.com) · [Research Portal](https://github.io)
 
-<!--
-**hariharamuvvala/hariharamuvvala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I architect production-grade distributed systems, multi-agent AI workflows, and zero-trust cloud platforms for regulated industries. Over 20+ years, I have led enterprise EHR/EMR interoperability (FHIR R4 / HL7), hybrid-cloud modernization, and operationalized the **7-Stage AI Development Life Cycle (AIDLC)** for high-stakes clinical and enterprise workloads.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Independent Research Focus: AI Security & Verifiable Governance Lab
+My current applied research investigates deterministic engineering controls for autonomous AI systems operating in regulated environments:
+
+* **Bounded Agent Autonomy & Runtime Guardrails:** Enforcing deterministic policy gates, schema validation, and Model Context Protocol (MCP) tool-boundary defenses outside the LLM.
+* **Cryptographic Provenance & Auditability:** Designing tamper-proof execution traces and automated compliance evidence mapped to **NIST AI RMF 1.0** and **ISO/IEC 42001**.
+* **Privacy-Preserving RAG & Context Isolation:** Preventing cross-tenant leakage, prompt extraction, and PII/PHI exposure across multi-agent state transitions.
+
+---
+
+### Featured Systems & Research Artifacts
+* **[`hariharamuvvala.github.io`](https://github.io)** — Research portal hosting threat matrices (MITRE ATLAS + OWASP LLM), governance telemetry mappings, literature syntheses, and guardrail benchmarks.
+* **[`golden-hour-agent-orchestrator`](https://github.com)** — Reference architecture for bounded multi-agent orchestration, state management, and deterministic execution routing.
+
+---
+
+### Core Architecture Stack
+`Python` · `FastAPI` · `LangGraph` · `Pydantic` · `MCP` · `NeMo Guardrails` · `AWS (ECS, KMS, S3, Bedrock)` · `OpenTelemetry` · `FHIR R4 / HL7`
